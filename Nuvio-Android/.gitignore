@@ -1,0 +1,32 @@
+# Android / Gradle build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+.gradle/
+build/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing material & secrets — NEVER commit
+*.jks
+*.keystore
+*.p12
+signing.properties
+keystore.properties
+google-services.json
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Downloaded plugin binaries
+*.cs3
+*.tmp

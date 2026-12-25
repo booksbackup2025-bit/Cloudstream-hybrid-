@@ -1,0 +1,165 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Material Design 3 Tonal Color System — Light */
+:root {
+  --md-sys-color-background: #faf8f5;
+  --md-sys-color-surface: #faf8f5;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #f4f1ec;
+  --md-sys-color-surface-container: #efece6;
+  --md-sys-color-surface-container-high: #e9e5de;
+  --md-sys-color-surface-container-highest: #e3dfd7;
+  --md-sys-color-on-surface: #1b1b18;
+  --md-sys-color-on-surface-variant: #4a4842;
+  --md-sys-color-outline: #79756d;
+  --md-sys-color-outline-variant: #cbc6bc;
+  --md-sys-color-primary: #825500;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #ffddb3;
+  --md-sys-color-on-primary-container: #291800;
+  --md-sys-color-secondary-container: #eae1cf;
+  --md-sys-color-on-secondary-container: #241f14;
+  --md-sys-color-tertiary-container: #cde8e1;
+  --md-sys-color-on-tertiary-container: #06201a;
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-error-container: #ffdad6;
+  --md-sys-color-on-error-container: #410002;
+}
+
+/* Material Design 3 Tonal Color System — Dark */
+.dark {
+  --md-sys-color-background: #101216;
+  --md-sys-color-surface: #101216;
+  --md-sys-color-surface-container-lowest: #0b0d10;
+  --md-sys-color-surface-container-low: #16191f;
+  --md-sys-color-surface-container: #1c2028;
+  --md-sys-color-surface-container-high: #242933;
+  --md-sys-color-surface-container-highest: #2e3440;
+  --md-sys-color-on-surface: #e6e8ee;
+  --md-sys-color-on-surface-variant: #b4bac6;
+  --md-sys-color-outline: #89909d;
+  --md-sys-color-outline-variant: #343944;
+  --md-sys-color-primary: #f5bf66;
+  --md-sys-color-on-primary: #422a00;
+  --md-sys-color-primary-container: #4b3410;
+  --md-sys-color-on-primary-container: #ffddb3;
+  --md-sys-color-secondary-container: #2e333f;
+  --md-sys-color-on-secondary-container: #e3e6ee;
+  --md-sys-color-tertiary-container: #1f3c36;
+  --md-sys-color-on-tertiary-container: #bde9dd;
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-error-container: #631618;
+  --md-sys-color-on-error-container: #ffdad6;
+}
+
+html {
+  background-color: var(--md-sys-color-background);
+  color: var(--md-sys-color-on-surface);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--md-sys-color-background);
+  color: var(--md-sys-color-on-surface);
+  transition: background-color 200ms cubic-bezier(0.2, 0, 0, 1), color 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Nuvio native preview theme tokens mirrored from Compose NuvioTheme.kt (M3) */
+[data-nuvio-theme="dark"] {
+  --nv-bg: #101216;
+  --nv-surface: #181c23;
+  --nv-surface-alt: #242933;
+  --nv-border: rgba(255, 255, 255, 0.08);
+  --nv-text: #e6e8ee;
+  --nv-text-secondary: #b4bac6;
+  --nv-text-muted: #7e8694;
+  --nv-accent: #f5bf66;
+  --nv-accent-fg: #3b2600;
+  --nv-accent-container: #4b3410;
+  --nv-on-accent-container: #ffddb3;
+  --nv-nav: #16191f;
+}
+
+[data-nuvio-theme="amoled"] {
+  --nv-bg: #000000;
+  --nv-surface: #0f1012;
+  --nv-surface-alt: #1b1d21;
+  --nv-border: rgba(255, 255, 255, 0.1);
+  --nv-text: #f5f5f7;
+  --nv-text-secondary: #b0b3b8;
+  --nv-text-muted: #74777d;
+  --nv-accent: #ff8a9b;
+  --nv-accent-fg: #4a0014;
+  --nv-accent-container: #5c1226;
+  --nv-on-accent-container: #ffd9de;
+  --nv-nav: #0b0c0e;
+}
+
+[data-nuvio-theme="light"] {
+  --nv-bg: #faf8f5;
+  --nv-surface: #ffffff;
+  --nv-surface-alt: #efece6;
+  --nv-border: rgba(27, 27, 24, 0.1);
+  --nv-text: #1b1b18;
+  --nv-text-secondary: #4a4842;
+  --nv-text-muted: #6f6c64;
+  --nv-accent: #825500;
+  --nv-accent-fg: #ffffff;
+  --nv-accent-container: #ffddb3;
+  --nv-on-accent-container: #291800;
+  --nv-nav: #f4f1ec;
+}
+
+[data-nuvio-theme="catppuccin"] {
+  --nv-bg: #1e1e2e;
+  --nv-surface: #252639;
+  --nv-surface-alt: #313244;
+  --nv-border: rgba(205, 214, 244, 0.1);
+  --nv-text: #cdd6f4;
+  --nv-text-secondary: #a6adc8;
+  --nv-text-muted: #7f849c;
+  --nv-accent: #89b4fa;
+  --nv-accent-fg: #11111b;
+  --nv-accent-container: #313b5c;
+  --nv-on-accent-container: #d8e5ff;
+  --nv-nav: #181825;
+}
+
+[data-nuvio-theme="material-you"] {
+  --nv-bg: #0f1415;
+  --nv-surface: #171e20;
+  --nv-surface-alt: #222b2e;
+  --nv-border: rgba(206, 229, 232, 0.1);
+  --nv-text: #e1e8ea;
+  --nv-text-secondary: #a9b8bc;
+  --nv-text-muted: #75868b;
+  --nv-accent: #84d2d9;
+  --nv-accent-fg: #00363b;
+  --nv-accent-container: #124b51;
+  --nv-on-accent-container: #bef0f4;
+  --nv-nav: #141a1c;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

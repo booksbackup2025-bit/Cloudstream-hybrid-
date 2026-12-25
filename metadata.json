@@ -1,0 +1,6 @@
+{
+  "name": "Nuvio Android Studio",
+  "description": "Standalone Android streaming discovery and playback project built on Stremio catalogues, CloudStream runtime extensions, and Media3 ExoPlayer, complete with source repository, CI workflow, and interactive preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
